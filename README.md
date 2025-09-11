@@ -1,5 +1,5 @@
 # BreakoutFPGA
-An approximate clone of the Atari game 'Breakout' for the BASYS3 FPGA board.
+An approximate clone of the Atari game 'Breakout' for the Basys 3 FPGA board.
 By Jason Polakowski, Aug - Sep, 2025.
 
 TO IMPORT AND BUILD PROJECT:
