@@ -3,7 +3,7 @@ An approximate clone of the Atari game 'Breakout' for the BASYS3 FPGA board.
 By Jason Polakowski, Aug - Sep, 2025.
 
 TO IMPORT AND BUILD PROJECT:
-1. If you haven't previously installed the Basys3 board files in Vivado, follow the tutorial here: https://digilent.com/reference/programmable-logic/guides/installing-vivado-and-vitis#install_digilent_s_board_files
+1. If you haven't previously installed the Basys 3 board files in Vivado, follow the tutorial here: https://digilent.com/reference/programmable-logic/guides/installing-vivado-and-vitis#install_digilent_s_board_files
 2. Create a new project in Vivado. Give it a name and location, and hit 'Next'.
 3. Make sure 'RTL Project' is checked, and hit 'Next'.
 4. Set the target language as Verilog and add all of the files from /sources. Hit 'Next'.
